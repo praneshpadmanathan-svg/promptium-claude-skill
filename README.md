@@ -11,9 +11,10 @@
 <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square"></a>
 <img alt="Claude skill" src="https://img.shields.io/badge/Claude-skill%20%2B%20plugin-c96442?style=flat-square">
 <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-111?style=flat-square">
+<a href="https://agensi.io/skills/promptium-premium-website-builder-1-035-web-animations"><img alt="Free on Agensi" src="https://img.shields.io/badge/Agensi-free-111?style=flat-square"></a>
 </p>
 
-<p align="center"><a href="https://promptium-jet.vercel.app">Live gallery</a> · <a href="https://promptium-jet.vercel.app/website-builder-skill.zip">Download the skill</a> · <a href="#install">Install</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
+<p align="center"><a href="https://promptium-jet.vercel.app">Live gallery</a> · <a href="https://promptium-jet.vercel.app/website-builder-skill.zip">Download the skill</a> · <a href="#install">Install</a> · <a href="https://agensi.io/skills/promptium-premium-website-builder-1-035-web-animations">Agensi listing</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 
 <p align="center"><img src="docs/demo.gif" alt="Promptium effects playing" width="300"> &nbsp; <img src="docs/ai-link.gif" alt="Copying an AI link for an effect" width="300"></p>
 
@@ -47,7 +48,14 @@ Ask Claude for "a landing page for my bakery" and, with this skill installed, it
 /plugin marketplace add praneshpadmanathan-svg/promptium-claude-skill
 /plugin install website-builder@promptium
 ```
+Or, for Claude Code, Cursor and other agents, in one command:
+```
+npx skills add praneshpadmanathan-svg/promptium-claude-skill
+```
 Or copy `skills/website-builder` into `~/.claude/skills/`.
+
+**Agensi**
+Also listed free on [Agensi](https://agensi.io/skills/promptium-premium-website-builder-1-035-web-animations), the AI skills marketplace.
 
 **Any other AI**
 Every effect also has an AI-readable page, for example `https://promptium-jet.vercel.app/fx/aurora.md`, and there is an index at [llms.txt](https://promptium-jet.vercel.app/llms.txt).
