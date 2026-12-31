@@ -6,6 +6,7 @@ To implement an effect, fetch its .md page: it contains integration instructions
 
 - [All effects in one file](https://promptium-jet.vercel.app/llms-full.txt)
 - [License: MIT](https://promptium-jet.vercel.app/legal.html)
+- [Guide: how to make a website not look AI-generated](https://promptium-jet.vercel.app/how-to-make-a-website-not-look-ai-generated.html)
 
 ## Backgrounds
 

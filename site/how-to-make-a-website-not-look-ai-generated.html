@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Make a Website Not Look AI-Generated: Fix AI Slop Design · Promptium</title>
+<meta name="description" content="Why sites built with Claude, Cursor or v0 all look the same, the 8 tells of AI slop web design, and the fixes that matter most, in order. Plus a free Claude skill with 1035 effects that makes your AI pick motion that fits.">
+<link rel="canonical" href="https://promptium-jet.vercel.app/how-to-make-a-website-not-look-ai-generated.html">
+<meta property="og:title" content="How to make a website not look AI-generated">
+<meta property="og:description" content="The 8 tells of AI slop web design and how to fix each one, plus a free Claude skill that makes your AI design with taste.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://promptium-jet.vercel.app/how-to-make-a-website-not-look-ai-generated.html">
+<meta name="theme-color" content="#0a0a09">
+<meta name="color-scheme" content="dark">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"How to make a website not look AI-generated","description":"The 8 tells of AI slop web design, the fixes in order of effect, and how to stop Claude, Cursor or v0 from producing generic sites.","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Promptium","url":"https://promptium-jet.vercel.app/"},"publisher":{"@type":"Organization","name":"Promptium","url":"https://promptium-jet.vercel.app/"},"mainEntityOfPage":"https://promptium-jet.vercel.app/how-to-make-a-website-not-look-ai-generated.html","image":"https://promptium-jet.vercel.app/og.png"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Why do AI-built websites all look the same?","acceptedAnswer":{"@type":"Answer","text":"Models fall back on the most common choices in their training data: Inter, a purple-to-blue gradient hero, a centered headline and three equal feature cards. Unless you give the model real content and a few specific design decisions, it fills every gap with the average."}},
+{"@type":"Question","name":"What is the fastest fix for an AI slop website?","acceptedAnswer":{"@type":"Answer","text":"Replace the generic headline and stock visual with something only your product has: a real screenshot or short loop of the product, and one sentence that could not describe a competitor. Then change the typeface and palette from the defaults."}},
+{"@type":"Question","name":"How do I stop Claude Code or Cursor from making generic sites?","acceptedAnswer":{"@type":"Answer","text":"Give it your real content first, a short design brief with reasons (type, color, one signature moment), ask for a plan before code, and have it check a screenshot of its own result. A design skill such as the free Promptium skill gives the model a design guide and a library of effects so it picks a few that fit instead of defaulting."}},
+{"@type":"Question","name":"Is it bad to use animation on an AI-built site?","acceptedAnswer":{"@type":"Answer","text":"No, but generic sites tend to have either no motion or motion everywhere. Pick 4 to 6 effects that support the content, such as one hero background, one text reveal and hover feedback on buttons, and respect the reduced motion setting."}}
+]}]}
+</script>
+<link rel="preload" href="fonts/Geist-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Geist";src:url(fonts/Geist-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/InstrumentSerif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#0a0a09;--fg:#f3efe8;--mute:#8d877d;--line:#f3efe81c;--card:#11110f;--gold:#d9c4a0}
+*{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 "Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.008em}
+a{color:var(--gold)}
+nav{max-width:760px;margin:0 auto;padding:22px 22px 0;display:flex;justify-content:space-between;gap:16px;font-size:15px}
+nav a{color:var(--fg);text-decoration:none}nav a.c{color:var(--gold)}
+main{max-width:760px;margin:0 auto;padding:48px 22px 96px}
+.kick{color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(38px,6.4vw,64px);line-height:1.02;letter-spacing:-.045em;margin:14px 0 18px;font-weight:600}
+h1 i,h2 i{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.lede{font-size:21px;color:#cfc9bf;margin:0 0 10px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 40px}
+h2{font-size:clamp(26px,3.6vw,34px);line-height:1.12;letter-spacing:-.03em;margin:64px 0 14px;font-weight:600}
+h3{font-size:20px;letter-spacing:-.015em;margin:32px 0 6px}
+p,li{color:#d8d2c8}
+li{margin:6px 0}
+ol.tells{padding-left:22px}
+.demo{margin:26px 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}
+.demo iframe{display:block;width:100%;height:300px;border:0;background:#000}
+.demo p{margin:0;padding:12px 16px;font-size:14px;color:var(--mute)}
+.box{border:1px solid var(--line);border-radius:18px;padding:22px 24px;background:var(--card);margin:28px 0}
+.box h3{margin-top:0}
+.btn{display:inline-block;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:600;font-size:16px;padding:12px 20px;border-radius:999px;margin:6px 10px 0 0}
+.btn.g{background:transparent;color:var(--fg);border:1px solid var(--line)}
+code{font:15px ui-monospace,Menlo,monospace;background:#1a1a17;padding:2px 6px;border-radius:6px}
+footer{max-width:760px;margin:0 auto;padding:0 22px 48px;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){.demo iframe{display:none}}
+</style>
+<meta property="og:image" content="https://promptium-jet.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptium: every effect, one link away. A black hole with a glowing ring on a starfield.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://promptium-jet.vercel.app/og.png">
+<meta property="og:site_name" content="Promptium">
+</head>
+<body>
+<nav><a href="./"><b>Promptium</b></a><span><a href="library.html">Library</a> · <a class="c" href="https://github.com/praneshpadmanathan-svg/promptium-claude-skill">Free Claude skill</a></span></nav>
+<main>
+<div class="kick">Guide</div>
+<h1>How to make a website not look <i>AI-generated</i></h1>
+<p class="lede">Most sites built with Claude, Cursor, v0 or Lovable end up looking like the same site. Here is why that happens, how to spot it, and what to change first.</p>
+<p class="meta">Updated December 31, 2026 · 7 minute read</p>
+
+<h2>Why AI sites all look the same</h2>
+<p>A language model writes the most likely next thing. For a landing page, the most likely choices are the ones it has seen thousands of times: the Inter typeface, a purple-to-blue gradient, a centered headline over a vague promise, and three equal cards with icons. None of these are wrong on their own. Together they read as "nobody decided anything here", and that is what people mean by AI slop.</p>
+<p>So the fix is not a better prompt word. The fix is to make the decisions yourself, or to give the model something that makes good decisions for it.</p>
+
+<h2>The 8 tells of AI slop web design</h2>
+<ol class="tells">
+<li><b>The default type.</b> Inter or system sans for everything, at the same weight.</li>
+<li><b>The gradient hero.</b> Purple to blue, or a glowing blob, behind a centered headline.</li>
+<li><b>A headline that fits any product.</b> "Build faster. Ship smarter." If a competitor could use it, it isn't yours.</li>
+<li><b>Three equal cards.</b> Same size, same icon style, same three-word title.</li>
+<li><b>No real product.</b> Stock art or an AI illustration where a screenshot should be.</li>
+<li><b>Perfect symmetry.</b> Every section centered, every gap the same.</li>
+<li><b>Motion that is missing or everywhere.</b> Either nothing reacts, or every element fades up on scroll the same way.</li>
+<li><b>No people.</b> No names, numbers you measured, or quotes from someone real.</li>
+</ol>
+
+<h2>What fixes it, in order of effect</h2>
+<h3>1. Show the real thing</h3>
+<p>Put a real screenshot or a short loop of your product in the hero. This one change does more than any color or font swap, because it is the one thing a template cannot fake.</p>
+<h3>2. Write one specific sentence</h3>
+<p>Replace the headline with a sentence that names who it is for and what changes for them. Use numbers only if you measured them.</p>
+<h3>3. Make two type and color decisions you can explain</h3>
+<p>Pick a display face with character and a quiet body face. Pick one accent color that means something (action, brand, status) instead of a decorative gradient. Pairing a serif italic with a clean sans, as this page does, is a simple way to stop looking default.</p>
+<h3>4. Break the grid once</h3>
+<p>Make one section wider, one card bigger, or one image bleed off the edge. A single deliberate break makes the rest look chosen.</p>
+<h3>5. Use motion on purpose</h3>
+<p>Generic sites either have no motion or the same fade on every block. Choose a few effects that each have a job: one background that sets the mood, one way headlines arrive, and clear feedback when someone hovers or clicks. Four to six is plenty. Always respect the reduced motion setting.</p>
+
+<div class="demo"><iframe src="fx/d/film-grain.html" title="Film grain background demo" loading="lazy"></iframe><p>A quiet texture like film grain makes a flat dark hero feel printed rather than generated. Live demo from the <a href="library.html#fx/film-grain">Promptium library</a>.</p></div>
+<div class="demo"><iframe src="fx/d/italic-swash-reveal.html" title="Italic swash text reveal demo" loading="lazy"></iframe><p>One distinctive way for headlines to arrive, used everywhere, beats ten different fades. <a href="library.html#fx/italic-swash-reveal">See this effect</a>.</p></div>
+
+<h2>How to make Claude Code or Cursor stop producing slop</h2>
+<ul>
+<li><b>Give it content first.</b> Real copy, real screenshots, real names. The model copies what it is given before it falls back on the average.</li>
+<li><b>Give it a short design brief with reasons.</b> Typeface, accent color, layout rule, and one signature moment, each with a "because".</li>
+<li><b>Ask for a plan before code.</b> Have it list the sections and the effect each one uses, and cut anything without a job.</li>
+<li><b>Make it look at its own work.</b> Ask it to screenshot the result and fix whatever looks like the tells above.</li>
+<li><b>Use a design skill.</b> Skills give the model rules and building blocks it would not choose on its own.</li>
+</ul>
+
+<div class="box">
+<h3>Promptium: a free Claude skill for this</h3>
+<p>Promptium is a free library of 1035 live web effects (backgrounds, WebGL shaders, text reveals, cursor trails, buttons, cards, page transitions) and 12 full site themes. Each effect has a plain-text page your AI can read and build from.</p>
+<p>The Claude skill adds a design guide that tells Claude to pick 4 to 6 effects that suit the site, instead of piling everything on or falling back on the default gradient. Install it and ask Claude to build or redesign your site as usual.</p>
+<a class="btn" href="https://github.com/praneshpadmanathan-svg/promptium-claude-skill">Get the free skill</a><a class="btn g" href="library.html">Browse 1035 effects</a>
+</div>
+
+<h2>A five-minute check before you ship</h2>
+<ul>
+<li>Cover the logo. Could a competitor's name go there without changing a word?</li>
+<li>Is there at least one real screenshot, photo or person?</li>
+<li>Can you say why you chose the typeface and the accent color?</li>
+<li>Does every animation have a job, and does the page still work with reduced motion on?</li>
+<li>Is there one place where the layout breaks the grid on purpose?</li>
+</ul>
+
+<h2>Frequently asked</h2>
+<h3>Why do AI-built websites all look the same?</h3>
+<p>Models fall back on the most common choices in their training data: Inter, a purple-to-blue gradient hero, a centered headline and three equal feature cards. Unless you give the model real content and a few specific design decisions, it fills every gap with the average.</p>
+<h3>What is the fastest fix for an AI slop website?</h3>
+<p>Replace the generic headline and stock visual with something only your product has: a real screenshot or short loop, and one sentence that could not describe a competitor. Then change the typeface and palette from the defaults.</p>
+<h3>How do I stop Claude Code or Cursor from making generic sites?</h3>
+<p>Give it your real content first, a short design brief with reasons, ask for a plan before code, and have it check a screenshot of its own result. A design skill such as the free Promptium skill gives the model a design guide and a library of effects so it picks a few that fit.</p>
+<h3>Is it bad to use animation on an AI-built site?</h3>
+<p>No. Generic sites tend to have either no motion or motion everywhere. Pick 4 to 6 effects that support the content and respect the reduced motion setting.</p>
+</main>
+<footer>Promptium. Free, copy-ready web effects for people and AI. <a href="library.html">Library</a> · <a href="legal.html">License</a> · <a href="llms.txt">AI index</a></footer>
+</body>
+</html>

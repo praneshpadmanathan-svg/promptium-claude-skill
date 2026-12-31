@@ -19,6 +19,8 @@
 
 Ask Claude for "a landing page for my bakery" and, with this skill installed, it picks a fitting theme or a signature effect, a matching headline style, one consistent button hover and scroll reveal, and leaves out the rest. No more generic fade-ins.
 
+Tired of AI-built sites that all look the same? Read [How to make a website not look AI-generated](https://promptium-jet.vercel.app/how-to-make-a-website-not-look-ai-generated.html): the 8 tells of AI slop web design and what to fix first.
+
 ## How Claude uses it
 
 1. Reads your brief and picks a mood (luxury, tech, playful, editorial, calm, utility).

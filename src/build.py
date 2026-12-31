@@ -89,7 +89,7 @@ for f in FX:
 
 # llms.txt (index) and llms-full.txt (everything)
 lines = [f"# {SITE}", "", f"> {SITE} is a library of {len(FX)} copy-ready web effects (animated backgrounds, WebGL shaders, particles, cursor trails, text animations, hover effects, loaders, 3D and scroll effects). Every effect is a complete, dependency-free HTML snippet with an AI-readable spec page.", "",
-         "To implement an effect, fetch its .md page: it contains integration instructions, customization options and the full source.", "", f"- [All effects in one file]({ORIGIN}/llms-full.txt)", f"- [License: MIT]({ORIGIN}/legal.html)", ""]
+         "To implement an effect, fetch its .md page: it contains integration instructions, customization options and the full source.", "", f"- [All effects in one file]({ORIGIN}/llms-full.txt)", f"- [License: MIT]({ORIGIN}/legal.html)", f"- [Guide: how to make a website not look AI-generated]({ORIGIN}/how-to-make-a-website-not-look-ai-generated.html)", ""]
 for c in CATS:
     lines.append(f"## {c}\n")
     for f in FX:
@@ -99,7 +99,7 @@ for c in CATS:
 open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines) + "\n## Themes (whole prebuilt sites)\n\n" + "".join(f"- [{t['name']}]({ORIGIN}/themes/{t['slug']}.md): {t['summary']}\n" for t in json.load(open(os.path.join(os.path.dirname(__file__), "themes", "themes.json")))))
 open(os.path.join(OUT, "llms-full.txt"), "w").write("\n\n---\n\n".join(spec(f) for f in FX if f["slug"] not in LOCKED))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
-urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/themes.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
+urls = [ORIGIN + "/", ORIGIN + "/library.html", ORIGIN + "/themes.html", ORIGIN + "/llms.txt", ORIGIN + "/legal.html", ORIGIN + "/how-to-make-a-website-not-look-ai-generated.html"] + [f"{ORIGIN}/fx/{f['slug']}.md" for f in FX]
 open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
 CONTACT = os.environ.get("CONTACT", "ClipsareCool3@gmail.com")
 shutil.copytree(os.path.join(os.path.dirname(__file__), "fonts"), os.path.join(OUT, "fonts"))
@@ -131,6 +131,10 @@ home = open(os.path.join(os.path.dirname(__file__), "home.template.html")).read(
 home = (home.replace("__COUNT__", str(len(FX))).replace("__ORIGIN__", ORIGIN).replace("__NCATS__", str(len(CATS)))
             .replace("__CATCOUNTS__", json.dumps(counts)).replace("__PROMO__", PROMO_LABEL if PROMO else "").replace("__SKILL_URL__", skill_build.REPO_URL if False else "https://github.com/praneshpadmanathan-svg/promptium-claude-skill"))
 open(os.path.join(OUT, "index.html"), "w").write(home)
+# guide page aimed at "how to make a website not look AI-generated" searches
+guide = open(os.path.join(os.path.dirname(__file__), "guide-not-ai-slop.html")).read()
+guide = guide.replace("__COUNT__", str(len(FX))).replace("__ORIGIN__", ORIGIN).replace("__SKILL_URL__", "https://github.com/praneshpadmanathan-svg/promptium-claude-skill")
+open(os.path.join(OUT, "how-to-make-a-website-not-look-ai-generated.html"), "w").write(guide)
 pass  # pricing page retired: everything is free
 # ---- social preview image on every page ----
 shutil.copy(os.path.join(os.path.dirname(__file__), "og.png"), os.path.join(OUT, "og.png"))
@@ -181,7 +185,7 @@ License: MIT (free for personal and commercial use). See {ORIGIN}/legal.html
 th = open(os.path.join(os.path.dirname(__file__), "themes.template.html")).read()
 th = th.replace("__THEMES__", json.dumps(THEMES).replace("</", "<\\/")).replace("__ORIGIN__", ORIGIN).replace("__COUNT__", str(len(FX)))
 open(os.path.join(OUT, "themes.html"), "w").write(th)
-for _p in ["index.html", "library.html", "themes.html", "legal.html"] + [f"themes/{t['slug']}.html" for t in THEMES]: add_og(_p)
+for _p in ["index.html", "library.html", "themes.html", "legal.html", "how-to-make-a-website-not-look-ai-generated.html"] + [f"themes/{t['slug']}.html" for t in THEMES]: add_og(_p)
 open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls + [f"{ORIGIN}/themes/{t['slug']}.html" for t in THEMES] + [f"{ORIGIN}/themes/{t['slug']}.md" for t in THEMES]) + "</urlset>\n")
 # ---- the Claude skill ----
 import skill_build
